@@ -112,7 +112,10 @@ const techSkills = [
                     <div class="cert-img-container">
                         <img src="${item.img}" alt="${item.title}" class="cert-img">
                         <div class="cert-hover-overlay">
-                            <button class="cert-btn">View Details</button>
+                              <button class="certificate-btn"
+        onclick="openCertificate('${item.img}')">
+    View Details
+</button>
                         </div>
                     </div>
                     <div class="cert-details">
@@ -172,3 +175,15 @@ const techSkills = [
     window.addEventListener('resize', generateGrid);
 });
 
+function openCertificate(imagePath) {
+    const modal = document.getElementById("certificateModal");
+    const image = document.getElementById("fullCertificate");
+
+    image.src = imagePath;
+    modal.style.display = "flex";
+}
+
+function closeCertificate() {
+    document.getElementById("certificateModal").style.display = "none";
+    document.getElementById("fullCertificate").src = "";
+}
