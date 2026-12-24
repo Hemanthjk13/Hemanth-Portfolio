@@ -1052,3 +1052,39 @@ span.multiple-text {
 .project-card li {
     margin-bottom: 10px;
 }
+
+/* Certificate Popup */
+.certificate-modal {
+    display: none;
+    position: fixed;
+    z-index: 99999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    overflow: auto;
+}
+
+.certificate-modal img {
+    max-width: 95%;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.close-certificate {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+    z-index: 100000;
+}
+
+.close-certificate:hover {
+    color: #00bcd4;
+}
