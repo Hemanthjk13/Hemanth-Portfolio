@@ -75,6 +75,7 @@ const techSkills = [
         { title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate", org : "Oracle University", img: "images/oracle.png" },
         { title: "Introduction to Python for Developers", org: "DataCamp", img: "images/Data_camp01.png" },
         { title: "Introduction to Python", org: "DataCamp", img: "images/Data_camp02.png" }
+        { title: "INTRODUCTION TO INDUSTRY 4.0 AND INDUSTRIAL INTERNET OF THINGS", org: "NPTEL", img: "images/NPTEL Certification.jpeg" }
    
     ];
 
